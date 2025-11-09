@@ -1,0 +1,46 @@
+/* Header Component Styles */
+.header-menu-icon {
+  color: #333333;
+}
+
+.header-logo-bg {
+  background-color: #0052A5;
+}
+
+.header-title {
+  color: #0052A5;
+}
+
+.header-subtitle {
+  color: #FFC72C;
+}
+
+.header-user-icon {
+  color: #333333;
+}
+
+.header-user-text {
+  color: #333333;
+}
+
+.header-cart-badge {
+  background-color: #FF6B6B;
+}
+
+/* HeroBanner Component Styles */
+.hero-slide-1 {
+  background: linear-gradient(135deg, #0052A5 0%, #007A33 100%);
+}
+
+.hero-slide-2 {
+  background: linear-gradient(135deg, #007A33 0%, #FFC72C 100%);
+}
+
+.hero-slide-3 {
+  background: linear-gradient(135deg, #FF6B6B 0%, #0052A5 100%);
+}
+
+/* Footer Component Styles */
+.footer-logo-bg {
+  background-color: #0052A5;
+}
